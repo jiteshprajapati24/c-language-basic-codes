@@ -1,0 +1,272 @@
+----------------------------------------------------------------------------------------
+[1]
+    "Hello World !!",
+----------------------------------------------------------------------------------------
+[2] addition of two numbers
+=> 
+#include <stdio.h>
+int main() {    
+
+    int number1, number2, sum;
+    
+    printf("Enter two integers: ");
+    scanf("%d %d", &number1, &number2);
+
+    // calculate the sum
+    sum = number1 + number2;      
+    
+    printf("%d + %d = %d", number1, number2, sum);
+    return 0;
+}
+~>
+Enter two integers: 12
+11
+12 + 11 = 23
+=>
+#include <iostream>
+using namespace std;
+
+int main() {
+
+  int first_number, second_number, sum;
+    
+  cout << "Enter two integers: ";
+  cin >> first_number >> second_number;
+
+  // sum of two numbers in stored in variable sumOfTwoNumbers
+  sum = first_number + second_number;
+
+  // prints sum 
+  cout << first_number << " + " <<  second_number << " = " << sum;     
+
+  return 0;
+}
+~>
+Enter two integers: 4
+5
+4 + 5 = 9
+=>
+class Main {
+
+  public static void main(String[] args) {
+    
+    int first = 10;
+    int second = 20;
+
+    // add two numbers
+    int sum = first + second;
+    System.out.println(first + " + " + second + " = "  + sum);
+  }
+}
+~> 
+Enter two numbers
+10 20
+The sum is: 30
+=>
+# This program adds two numbers
+
+num1 = 1.5
+num2 = 6.3
+
+# Add two numbers
+sum = num1 + num2
+
+# Display the sum
+print('The sum of {0} and {1} is {2}'.format(num1, num2, sum))
+~>
+The sum of 1.5 and 6.3 is 7.8
+----------------------------------------------------------------------------------------
+[6] average of two numbers
+=>
+#include <stdio.h>
+
+int main() {
+    int n1, n2;
+    float avg = 0;
+    
+    printf("Enter n1 : ");
+    scanf("%d", &n1);
+    printf("Enter n2 : ");
+    scanf("%d", &n2);
+    
+    avg = (float)(n1 + n2) / 2;
+    printf("Average : %f\n", avg);
+    
+    return 0;
+}
+~>
+Enter n1 : 2
+Enter n2 : 3
+Average : 2.500000
+=>
+#include <iostream>
+using namespace std; 
+
+int main(){
+    int x,y,sum;
+    float average;
+
+    cout << "Enter 2 integers : " << endl;
+    cin>>x>>y;
+    sum=x+y;
+    average=sum/2;
+    cout << "The average :" << average <<  endl;
+}
+~>
+Enter 2 integers :
+6
+4
+The average : 5
+=>
+public class Average {
+  public static void main(String[] args) {
+
+    // take two numbers
+    double num1 = 10;
+    double num2 = 20;
+
+    // calculate the sum value
+    sum = num1 + num2;
+    // calculate the average value
+    avg = sum/2;
+
+    // display result
+    System.out.println("Average: " + avg );
+  }
+}
+~>
+Average: 15.0
+=>
+# Python Program to Find Average of Two Numbers
+
+a = 5
+b = 10
+
+# Calculating average of two numbers
+avg = (a + b) / 2
+
+print("Average of two numbers = %.2f" %avg)
+~>
+Average of two numbers = 7.50
+----------------------------------------------------------------------------------------
+[7]absolute number
+=>
+#include <stdio.h>
+
+int main()
+{
+	int N = -12;
+
+	if (N < 0) {
+		N = (-1) * N;
+	}
+	printf("%d ", N);
+	return 0;
+}
+~>
+12
+=>
+#include <iostream>
+#include <cstdlib>
+using namespace std;
+
+int main() {
+  cout << abs(-5);
+  return 0;
+}
+~>
+5
+=>
+class GFG {
+
+	public static void main(String[] args)
+	{
+		int n = -7;
+
+		// Applying absolute math function and
+		int value = Math.abs(n);
+
+		System.out.println(
+			"Absolute value : " + value);
+	}
+}
+~>
+Absolute value : 7
+=>
+number = -20
+
+absolute_number = abs(number)
+print(absolute_number)
+~>
+20
+----------------------------------------------------------------------------------------
+[8]  Check Number is Even or Odd
+=>
+#include <stdio.h>
+int main() {
+    int num;
+    printf("Enter an integer: ");
+    scanf("%d", &num);
+
+    if(num % 2 == 0)
+        printf("%d is even.", num);
+    else
+        printf("%d is odd.", num);
+    
+    return 0;
+}
+~>
+Enter an integer: -7
+-7 is odd.
+=>
+#include <iostream>
+using namespace std;
+
+int main() {
+  int n;
+
+  cout << "Enter an integer: ";
+  cin >> n;
+
+  if ( n % 2 == 0)
+    cout << n << " is even.";
+  else
+    cout << n << " is odd.";
+
+  return 0;
+}
+~>
+Enter an integer: 23
+23 is odd.
+=>
+import java.util.Scanner;
+
+public class EvenOdd {
+
+    public static void main(String[] args) {
+
+        Scanner reader = new Scanner(System.in);
+
+        System.out.print("Enter a number: ");
+        int num = reader.nextInt();
+
+        if(num % 2 == 0)
+            System.out.println(num + " is even");
+        else
+            System.out.println(num + " is odd");
+    }
+}
+~>
+Enter a number: 12
+12 is even
+=>
+# Python program to check if the input number is odd or even.
+
+num = int(input("Enter a number: "))
+if (num % 2) == 0:
+   print("{0} is Even".format(num))
+else:
+   print("{0} is Odd".format(num))
+~>
+Enter a number: 43
+43 is Odd
